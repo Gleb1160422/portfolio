@@ -19,4 +19,4 @@
 ## Публикация
 
 Сайт опубликован на GitHub Pages:
-https://Gleb1160422.github.io/portfolio/
+https://gleb1160422.github.io/portfolio/
